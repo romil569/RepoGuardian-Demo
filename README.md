@@ -8,6 +8,8 @@ Safe demonstration repository for RepoGuardian AI maintainer assistant.
 python -m pip install -r requirements.txt
 ```
 
+Use Python 3.12 or newer for local development.
+
 ## Run Tests
 
 ```bash
