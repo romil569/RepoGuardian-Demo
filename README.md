@@ -12,6 +12,8 @@ Use Python 3.12 or newer for local development.
 
 ## Run Tests
 
+Run the test suite before opening a pull request.
+
 ```bash
 python -m pytest
 ```
